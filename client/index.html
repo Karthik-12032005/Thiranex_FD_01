@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavana | Full Stack Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="bg"></div>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h1 class="logo">Kavana</h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Hello, I'm</h2>
+            <h1>Kavana</h1>
+            <p>Full Stack Developer | UI Designer | Problem Solver</p>
+            <button onclick="scrollToSection('projects')">View Projects</button>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <h2>About Me</h2>
+
+        <p class="about-text">
+            I am Kavana, a passionate Full Stack Developer focused on building modern, scalable,
+            and user-friendly web applications. I enjoy turning ideas into real-world digital products
+            using clean code and creative UI design.
+            <br><br>
+
+            I specialize in HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB.
+            My goal is to become a professional software engineer and build impactful applications
+            that solve real-world problems while delivering great user experience.
+            <br><br>
+
+            I constantly explore new technologies and improve my development and UI/UX skills.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+        <h2>Skills</h2>
+
+        <div class="grid">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">React</div>
+            <div class="card">Node.js</div>
+            <div class="card">Express</div>
+            <div class="card">MongoDB</div>
+            <div class="card">GitHub</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+        <h2>Projects</h2>
+
+        <div class="grid">
+            <div class="card project">
+                <h3>Portfolio Website</h3>
+                <p>Modern animated personal portfolio with responsive UI.</p>
+            </div>
+
+            <div class="card project">
+                <h3>E-Commerce App</h3>
+                <p>Full stack shopping website with authentication system.</p>
+            </div>
+
+            <div class="card project">
+                <h3>Task Manager</h3>
+                <p>Productivity app built using MERN stack.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <h2>Contact Me</h2>
+
+        <form onsubmit="handleSubmit(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Kavana | Full Stack Developer Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
